@@ -1,0 +1,97 @@
+# 🛒 E-Commerce Sales Analysis Dashboard | Power BI
+
+## 📌 Project Overview
+
+The E-Commerce Sales Analysis Dashboard is an interactive Power BI project developed to analyze sales performance, profit trends, customer behavior, and regional performance. The dashboard transforms raw sales data into meaningful insights, helping businesses make data-driven decisions and identify growth opportunities.
+
+## 🎯 Objectives
+
+- Analyze overall sales and profit performance.
+- Identify top-performing products and categories.
+- Monitor monthly sales trends.
+- Compare regional performance.
+- Understand customer purchasing behavior.
+- Support business decision-making through visual analytics.
+
+## 🚀 Key Features
+
+- Interactive Dashboard with Filters & Slicers
+- Sales and Profit Analysis
+- Category-wise Performance Tracking
+- Region-wise Sales Comparison
+- Monthly and Yearly Trend Analysis
+- KPI Cards for Quick Insights
+- Dynamic Visualizations and Reports
+
+## 📊 Key Performance Indicators (KPIs)
+
+- Total Sales
+- Total Profit
+- Total Orders
+- Profit Margin
+- Top Selling Categories
+- Regional Performance
+- Monthly Growth Trends
+
+## 🛠️ Tools & Technologies Used
+
+- Power BI Desktop
+- Power Query
+- DAX (Data Analysis Expressions)
+- Data Modeling
+- Data Visualization
+- Microsoft Excel (Data Source)
+
+## 📈 Business Insights
+
+- Identified top-performing product categories contributing maximum revenue.
+- Analyzed profit-generating regions and customer segments.
+- Tracked monthly sales fluctuations and growth patterns.
+- Discovered opportunities to improve profitability through data-driven analysis.
+
+## 📂 Project Structure
+
+├── E-Commerce Sales Analysis Dashboard.pbix
+├── Dashboard_Screenshot.png
+└── README.md
+
+## 📸 Dashboard Preview
+
+Add your dashboard screenshot here after uploading it to GitHub.
+
+```md
+![Dashboard Preview](Dashboard_Screenshot.png)
+```
+
+## 💡 Skills Demonstrated
+
+- Data Cleaning & Transformation
+- Data Modeling
+- DAX Measures & Calculations
+- Business Intelligence Reporting
+- Dashboard Design
+- Data Storytelling
+- Analytical Thinking
+
+## 📋 Dashboard Highlights
+
+✔ Sales Performance Analysis  
+✔ Profitability Tracking  
+✔ Regional Sales Insights  
+✔ Product Category Analysis  
+✔ Customer Behavior Analysis  
+✔ Interactive Business Reporting
+
+## 👨‍💻 Author
+
+**Lakhan Yadav**
+
+GitHub: https://github.com/yadav1lakhan-cell
+
+
+## ⭐ Conclusion
+
+This Power BI dashboard provides a comprehensive view of e-commerce business performance through interactive visualizations and actionable insights. It enables stakeholders to monitor key metrics, identify trends, and make informed business decisions efficiently.
+
+---
+⭐ If you found this project useful, consider giving the repository a star.
