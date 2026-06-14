@@ -2,96 +2,378 @@
 
 ## 📌 Project Overview
 
-The E-Commerce Sales Analysis Dashboard is an interactive Power BI project developed to analyze sales performance, profit trends, customer behavior, and regional performance. The dashboard transforms raw sales data into meaningful insights, helping businesses make data-driven decisions and identify growth opportunities.
+This project is an interactive **E-Commerce Sales Analysis Dashboard** developed using **Power BI**. The dashboard analyzes sales performance, profitability, customer spending behavior, order trends, and regional performance to help businesses make data-driven decisions.
 
-## 🎯 Objectives
+The dashboard converts raw customer and order data into meaningful business insights through interactive visualizations, KPIs, slicers, and trend analysis.
 
-- Analyze overall sales and profit performance.
-- Identify top-performing products and categories.
-- Monitor monthly sales trends.
-- Compare regional performance.
-- Understand customer purchasing behavior.
-- Support business decision-making through visual analytics.
+---
 
-## 🚀 Key Features
+## 🎯 Business Objective
 
-- Interactive Dashboard with Filters & Slicers
-- Sales and Profit Analysis
-- Category-wise Performance Tracking
-- Region-wise Sales Comparison
-- Monthly and Yearly Trend Analysis
-- KPI Cards for Quick Insights
-- Dynamic Visualizations and Reports
+The main objective of this project is to help management answer critical business questions such as:
 
-## 📊 Key Performance Indicators (KPIs)
+- Which region generates the highest sales?
+- Which state contributes the most revenue?
+- Which product category performs best?
+- How are sales and orders changing over time?
+- Which cities generate the highest profit?
+- How do discounts impact profitability?
+- What are the overall sales, profit, and order trends?
 
-- Total Sales
-- Total Profit
-- Total Orders
-- Profit Margin
-- Top Selling Categories
-- Regional Performance
-- Monthly Growth Trends
+This dashboard enables stakeholders to monitor business performance and make strategic decisions.
+
+---
+
+## 📊 Dataset Information
+
+The project uses two datasets:
+
+### Customer Dataset
+
+| Column Name | Description |
+|------------|-------------|
+| Customer_ID | Unique Customer Identifier |
+| Customer_Name | Customer Name |
+| Age | Customer Age |
+| Gender | Customer Gender |
+| City | Customer City |
+| State | Customer State |
+| Join_Date | Customer Registration Date |
+| Customer_Rating | Customer Rating |
+| Active_Status | Active/Inactive Customer |
+| Total_Orders | Total Orders Placed |
+| Return_Count | Number of Returned Orders |
+| Total_Returned_Amount | Total Returned Amount |
+| Total_Spend | Total Customer Spending |
+| Preferred_Category | Preferred Product Category |
+
+### Orders Dataset
+
+| Column Name | Description |
+|------------|-------------|
+| Order_ID | Unique Order Identifier |
+| Customer_ID | Customer Reference |
+| Order_Date | Order Date |
+| Ship_Date | Shipping Date |
+| Product_ID | Product Identifier |
+| Category | Product Category |
+| Sub_Category | Product Subcategory |
+| Quantity | Product Quantity |
+| Sales | Revenue Generated |
+| Profit | Profit Earned |
+| Discount | Discount Amount |
+| Discount % | Discount Percentage |
+| Shipping_Cost | Shipping Charges |
+| Delivery_Days | Delivery Duration |
+| Payment_Mode | Payment Method |
+| Region | Sales Region |
+| State | State |
+| City | City |
+
+---
 
 ## 🛠️ Tools & Technologies Used
 
 - Power BI Desktop
 - Power Query
 - DAX (Data Analysis Expressions)
+- Excel / CSV Files
 - Data Modeling
-- Data Visualization
-- Microsoft Excel (Data Source)
+- Interactive Visualizations
 
-## 📈 Business Insights
+---
 
-- Identified top-performing product categories contributing maximum revenue.
-- Analyzed profit-generating regions and customer segments.
-- Tracked monthly sales fluctuations and growth patterns.
-- Discovered opportunities to improve profitability through data-driven analysis.
+## 🔄 Data Cleaning & Transformation
 
-## 📂 Project Structure
+Before building the dashboard, the following data preparation steps were performed:
 
-├── E-Commerce Sales Analysis Dashboard.pbix
-├── Dashboard_Screenshot.png
-└── README.md
+### Data Cleaning
 
-## 📸 Dashboard Preview
+- Removed duplicate records
+- Handled missing values
+- Corrected inconsistent entries
+- Standardized text formatting
+- Fixed data types
 
-Add your dashboard screenshot here after uploading it to GitHub.
+### Data Transformation
 
-```md
-![Dashboard Preview](Dashboard_Screenshot.png)
+- Converted date columns into proper date format
+- Created calculated measures
+- Optimized columns for reporting
+- Improved dataset quality
+
+### Data Modeling
+
+A relationship was created between Customer and Orders tables using:
+
+Customer_ID
+
+Data Model Structure:
+
+Customer Table (Dimension Table)
+↓
+Customer_ID
+↓
+Orders Table (Fact Table)
+
+Benefits:
+
+- Faster report performance
+- Accurate calculations
+- Better filtering and analysis
+
+---
+
+## 📈 Key Performance Indicators (KPIs)
+
+The dashboard tracks the following KPIs:
+
+| KPI | Value |
+|------|--------|
+| Total Spend | 39M |
+| Total Sales | 884K |
+| Total Profit | 131K |
+| Total Orders | 12K |
+
+---
+
+## 📊 Dashboard Features
+
+# Page 1 – Sales Performance Dashboard
+
+### KPI Cards
+
+- Total Spend
+- Total Sales
+- Total Profit
+- Total Orders
+
+### Sales by Region
+
+Visual Type: Horizontal Bar Chart
+
+Purpose:
+Compare sales performance across East, North, South, and West regions.
+
+### Sales by Month
+
+Visual Type: Line Chart
+
+Purpose:
+Analyze monthly sales trends and seasonality.
+
+### Sales by State
+
+Visual Type: Column Chart
+
+Purpose:
+Compare revenue generated by different states.
+
+### Sales by Category
+
+Visual Type: Pie Chart
+
+Categories:
+
+- Electronics
+- Home
+- Clothing
+
+Purpose:
+Understand category-wise contribution to total sales.
+
+### Region Slicer
+
+Interactive filter allowing users to analyze specific regions.
+
+---
+
+# Page 2 – Profitability Dashboard
+
+### Total Orders by Month
+
+Visual Type: Area Chart
+
+Purpose:
+Track order volume trends over time.
+
+### Profit by City
+
+Visual Type: Column Chart
+
+Purpose:
+Identify cities generating maximum profit.
+
+### Discount by City
+
+Visual Type: Column Chart
+
+Purpose:
+Analyze discount distribution and effectiveness.
+
+### Profit by State
+
+Visual Type: Horizontal Bar Chart
+
+Purpose:
+Compare profitability among different states.
+
+---
+
+## 📊 DAX Measures Used
+
+### Total Sales
+
+```DAX
+Total Sales =
+SUM(Orders[Sales])
 ```
 
-## 💡 Skills Demonstrated
+### Total Profit
 
-- Data Cleaning & Transformation
-- Data Modeling
-- DAX Measures & Calculations
-- Business Intelligence Reporting
-- Dashboard Design
-- Data Storytelling
-- Analytical Thinking
+```DAX
+Total Profit =
+SUM(Orders[Profit])
+```
 
-## 📋 Dashboard Highlights
+### Total Orders
 
-✔ Sales Performance Analysis  
-✔ Profitability Tracking  
-✔ Regional Sales Insights  
-✔ Product Category Analysis  
-✔ Customer Behavior Analysis  
-✔ Interactive Business Reporting
+```DAX
+Total Orders =
+COUNT(Orders[Order_ID])
+```
+
+### Total Spend
+
+```DAX
+Total Spend =
+SUM(Customer[Total_Spend])
+```
+
+### Profit Margin %
+
+```DAX
+Profit Margin % =
+DIVIDE([Total Profit],[Total Sales])*100
+```
+
+---
+
+## 🔍 Key Insights
+
+### Sales Insights
+
+✅ East Region generated the highest sales.
+
+✅ South Region generated the lowest sales.
+
+✅ Electronics category contributed the highest share of total revenue.
+
+✅ Sales performance varied across different months.
+
+---
+
+### Profit Insights
+
+✅ Delhi generated the highest profit among all cities.
+
+✅ Karnataka showed strong profitability performance.
+
+✅ High discounts do not always result in higher profits.
+
+---
+
+### Customer Insights
+
+✅ Customer spending behavior can be monitored through Total Spend.
+
+✅ Customer order history helps identify valuable customers.
+
+✅ Return counts can be used to evaluate customer satisfaction.
+
+---
+
+## 💼 Business Benefits
+
+This dashboard helps organizations:
+
+- Monitor overall business performance
+- Track sales and profit trends
+- Analyze regional performance
+- Identify top-performing states and cities
+- Understand category contribution
+- Improve inventory planning
+- Optimize discount strategies
+- Support data-driven decision making
+- Improve profitability
+- Enhance marketing effectiveness
+
+---
+
+## 🚀 Future Enhancements
+
+Possible future improvements include:
+
+- Customer Segmentation Analysis
+- RFM Analysis
+- Customer Lifetime Value Analysis
+- Customer Churn Prediction
+- Sales Forecasting
+- Product Recommendation Analysis
+- Real-Time Data Integration
+- Advanced Profitability Analysis
+
+---
+
+## 📷 Dashboard Pages
+
+### Page 1 – Sales Analysis Dashboard
+
+Features:
+
+- KPI Cards
+- Sales by Region
+- Sales by Month
+- Sales by State
+- Sales by Category
+- Region Filter
+
+### Page 2 – Profitability Analysis Dashboard
+
+Features:
+
+- Orders by Month
+- Profit by City
+- Discount by City
+- Profit by State
+
+---
+
+## 📌 Conclusion
+
+The E-Commerce Sales Analysis Dashboard provides a comprehensive view of sales, profit, customer behavior, and regional performance. By leveraging Power BI, Power Query, DAX, and data modeling techniques, the dashboard transforms raw business data into actionable insights.
+
+The solution helps stakeholders quickly identify trends, monitor KPIs, improve operational efficiency, and make informed business decisions.
+
+---
 
 ## 👨‍💻 Author
 
 **Lakhan Yadav**
 
-GitHub: https://github.com/yadav1lakhan-cell
+Aspiring Data Analyst
 
+### Skills
 
-## ⭐ Conclusion
+- SQL
+- Python
+- Power BI
+- Excel
+- Pandas
+- Data Visualization
+- Data Analysis
 
-This Power BI dashboard provides a comprehensive view of e-commerce business performance through interactive visualizations and actionable insights. It enables stakeholders to monitor key metrics, identify trends, and make informed business decisions efficiently.
+### Connect With Me
 
----
-⭐ If you found this project useful, consider giving the repository a star.
+- LinkedIn: www.linkedin.com/in/lakhan-yadav-5b2b1a287
+- GitHub: https://github.com/your-github-username
